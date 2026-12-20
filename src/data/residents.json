@@ -2,6 +2,7 @@
   "residents": [
     {
       "name": "Натали",
+      "hidden": false,
       "role": "поэт, резидент и основатель клуба",
       "image": "./residents/resident_1.jpg",
       "imageFocus": "18%",
@@ -19,6 +20,7 @@
     },
     {
       "name": "Валерия Шумихина",
+      "hidden": true,
       "role": "поэт, резидент клуба и ведущая вечеров",
       "image": "./residents/resident_2.jpg",
       "imageFocus": "30%",
@@ -36,6 +38,7 @@
     },
     {
       "name": "Александр Виноградов",
+      "hidden": false,
       "role": "врач тела и поэт души",
       "image": "./residents/resident_3.jpg",
       "imageFocus": "30%",
@@ -53,6 +56,7 @@
     },
     {
       "name": "Анна Николаева",
+      "hidden": false,
       "role": "поэт, резидент клуба",
       "image": "./residents/resident_4.jpg",
       "imageFocus": "30%",
@@ -78,6 +82,7 @@
     },
     {
       "name": "Вероника Венедикторова",
+      "hidden": false,
       "role": "поэт, резидент клуба",
       "image": "./residents/resident_5.jpg",
       "imageFocus": "27%",
@@ -95,6 +100,7 @@
     },
     {
       "name": "Наталья Миронова",
+      "hidden": false,
       "role": "вокалистка, резидент клуба",
       "image": "./residents/resident_6.jpg",
       "imageFocus": "32%",
@@ -112,6 +118,7 @@
     },
     {
       "name": "DAYLY",
+      "hidden": false,
       "role": "вокалистка, резидент клуба",
       "image": "./residents/resident_7.jpg",
       "imageFocus": "24%",
@@ -133,6 +140,7 @@
     },
     {
       "name": "Надежда Цветкова",
+      "hidden": false,
       "role": "поэт, резидент клуба",
       "image": "./residents/resident_8.jpg",
       "imageFocus": "24%",
@@ -150,6 +158,7 @@
     },
     {
       "name": "Николай Никонов",
+      "hidden": true,
       "role": "вокалист, резидент клуба",
       "image": "./residents/resident_9.jpg",
       "imageFocus": "26%",
